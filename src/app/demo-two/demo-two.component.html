@@ -1,0 +1,49 @@
+<p>demo-two works!</p>
+
+<div>
+    <p style="color: black; font-weight: bold;"> Using TWO-Way Data Binding<br></p>
+    
+    <input [(ngModel)]="JobRoleOrder" type="text" placeholder="Type your option">
+    <p style="color: red; border: 10px;  background-color: bisque; margin: 5px; padding: 10px;">
+        So whenever we change value in above text box, the value below in drop down will get changed because of TWO-Way
+        Data Binding</p>
+    <br>
+    
+    
+    <select [(ngModel)]="JobRoleOrder">
+  <!-- Placeholder option -->
+  <option value="" disabled selected hidden>Select Job Role</option>
+
+  <!-- Dynamic options from array -->
+  <option *ngFor="let item of JobRole; let ind = index" [value]="ind">
+    {{ item }}
+  </option>
+</select>
+
+</div>
+
+
+
+
+
+<table class="table table-striped table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th *ngFor="let heading of Headings">{{heading}}</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let data of employes">
+            <td>{{data.empId}}</td>  
+            <td>{{data.empName}}</td>
+            <td>{{data.empLocation}}</td>
+            <td>{{data.empCTC}}</td>
+            <td>{{data.empRole}}</td>
+            <td>{{data.empExperience}}</td>
+            <td>{{data.empAge}}</td>
+            <td>
+    <button (click)="addAgain(data)">Add Again</button>
+           </td>
+        </tr>
+    </tbody>
+</table>
