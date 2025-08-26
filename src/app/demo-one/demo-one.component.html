@@ -1,0 +1,107 @@
+<p>demo-one works!</p>
+
+<div class="container border border-primary p-3 my-3" style="background-color: beige;">
+    <form>
+        <br>
+        <label>Employe Experience</label>
+        <input name="Experience" type="checkbox" [ngModel]="isChecked"
+            (ngModelChange)="EventFunction('EmployeExperience', $event)"><br>
+
+        <label>Previous Organization</label>
+        <input name="Previous Organization" type="text" [ngModel]="Organizationname"
+            (ngModelChange)="EventFunction('Previous Organization', $event)" placeholder="Enter Previous Organization">
+        <br>
+
+        <label>RoleApplied</label>
+        <select name="RoleApplied" [ngModel]="selectedValue" (ngModelChange)="EventFunction('RoleApplied', $event)">
+            <option value="1">DotNet-Developer</option>
+            <option value="2">FrontEnd Developer</option>
+            <option value="3">Backend Developer</option>
+            <option value="4">FullStack Developer</option>
+        </select>
+        <br>
+
+        <div class="text-center my-3">
+
+            <img [src]="offcieimg"  width="400" height="400"
+                class="img-fluid rounded border border-primary shadow-sm" />
+            <a [href]="imgLink" target="_blank">
+                <div style="color: brown;font-weight: bold;" class="mt-2 text-muted fst-italic">{{ ImgCaption }}</div>
+            </a>
+        </div>
+    </form>
+
+</div>
+
+<!-- <p>demo-one works!</p>
+<div class="row gx-3 gy-2 align-items-center">
+  <form>
+    <div class="mb-3">
+      <label for="employeName" class="form-label">Employee Name</label>
+      <input
+        type="text"
+        id="employeName"
+        name="employeName"
+        ngModel
+        #empName="ngModel"
+        required
+        placeholder="Enter Your Name"
+        class="form-control"
+      />
+    </div>
+
+    <div class="form-check mb-3">
+      <input
+        id="experience"
+        name="Experience"
+        type="checkbox"
+        [ngModel]="isChecked"
+        (ngModelChange)="EventFunction('Experience', $event)"
+        class="form-check-input"
+      />
+      <label for="experience" class="form-check-label">Employee Experience</label>
+    </div>
+
+    <div class="mb-3">
+      <label for="previousOrg" class="form-label">Previous Organization</label>
+      <input
+        id="previousOrg"
+        name="Previous Organization"
+        type="text"
+        [ngModel]="Organizationname"
+        (ngModelChange)="EventFunction('Previous Organization', $event)"
+        placeholder="Enter Previous Organization"
+        class="form-control"
+      />
+    </div>
+
+    <div class="mb-3">
+      <label for="roleApplied" class="form-label">Role Applied</label>
+      <select
+        id="roleApplied"
+        name="RoleApplied"
+        [ngModel]="selectedValue"
+        (ngModelChange)="EventFunction('RoleApplied', $event)"
+        class="form-select"
+      >
+        <option value="1">DotNet-Developer</option>
+        <option value="2">FrontEnd Developer</option>
+        <option value="3">Backend Developer</option>
+        <option value="4">FullStack Developer</option>
+      </select>
+    </div>
+
+    <div class="text-center my-3">
+      <a [href]="imgLink" target="_blank" class="d-inline-block">
+        <img
+          [src]="offcieimg"
+          alt="Employee Image"
+          width="400"
+          height="400"
+          class="img-fluid rounded border border-primary shadow-sm"
+        />
+        <div class="mt-2 text-muted fst-italic">{{ ImgCaption }}</div>
+      </a>
+    </div>
+  </form>
+</div> -->

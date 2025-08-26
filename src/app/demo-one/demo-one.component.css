@@ -1,0 +1,13 @@
+label {
+  color: brown;
+  font-weight: bold;
+}
+
+input {
+  /* Example styles */
+  border: 2px solid brown;
+  padding: 5px 10px;
+  font-weight: bold;
+  color: brown;
+  border-radius: 4px;
+}
