@@ -5,12 +5,14 @@ import { AppComponent } from './app.component';
 import { DemoOneComponent } from './demo-one/demo-one.component';
 import { FormsModule } from '@angular/forms';
 import { DemoTwoComponent } from './demo-two/demo-two.component';
+import { DemoThreeComponent } from './demo-three/demo-three.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     DemoOneComponent,
-    DemoTwoComponent
+    DemoTwoComponent,
+    DemoThreeComponent
   ],
   imports: [
     BrowserModule,

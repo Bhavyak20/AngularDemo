@@ -1,2 +1,34 @@
 <!-- <app-demo-one></app-demo-one> -->
-<app-demo-two></app-demo-two>
+<!-- <app-demo-two></app-demo-two> -->
+<div style="margin: 10px; border: 5px solid black; padding: 10px;">
+    !Parent Works <br>
+    <app-demo-three (sendData)="ReceiveEmpNames($event)" (sendlocation)="ReceiveEmpLocation($event)"
+        (sendEmpIDs)="ReceiveEmpIDs($event)" ></app-demo-three>
+   
+
+<table border="1" style="width: 100%; text-align: center; border-collapse: collapse;">
+  <thead>
+    <tr style="background-color: lightgreen;">
+      <th>Employee Details</th>
+      <th>Employee One</th>
+      <th>Employee Two</th>
+      <th>Employee Three</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th style="background-color:antiquewhite;">Employee Names</th>
+      <td *ngFor="let name of RecivedEmpList">{{ name }}</td>
+    </tr>
+    <tr>
+      <th style="background-color: antiquewhite;">Employee Locations</th>
+      <td *ngFor="let location of RecivedEmpLocation">{{ location }}</td>
+    </tr>
+    <tr>
+      <th style="background-color: antiquewhite;">Employee IDs</th>
+      <td *ngFor="let id of RecivedEmpIDs">{{ id }}</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>

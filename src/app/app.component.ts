@@ -7,4 +7,21 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'AngularDemo';
+
+  RecivedEmpList:any
+  RecivedEmpLocation:any
+  RecivedEmpIDs:any
+
+  ReceiveEmpNames(data:string[]){
+    console.log(data);
+    this.RecivedEmpList=data;
+  }
+  ReceiveEmpLocation(data:string[]){
+    console.log(data);
+    this.RecivedEmpLocation=data;
+  }
+  ReceiveEmpIDs(data:number[]){
+    console.log(data);
+    this.RecivedEmpIDs=data;
+  }
 }
